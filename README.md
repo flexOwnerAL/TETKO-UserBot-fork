@@ -1,19 +1,13 @@
 # TETKO UserBot
 
-Версия **0.0.9.19**. Юзербот для Telegram на базе Telethon.
+Версия **0.0.9.21-richforms**. Юзербот сделанный на Telethon.
 
-**Ядро:** TETKO · **Стиль модулей:** tetko-compat 0.0.9.0
+**Ядро:** TETKO
+**Стиль модулей:** tetko-compat 0.0.9.0
 
 ## Авторы
 
 - [@flexownerAL](https://github.com/flexOwnerAL)
-- [@anhedonuya](https://github.com/anhedonuya)
-
-## Требования
-
-- **Python 3.10+**
-- **pip**, **git**
-- **Termux** (Android) / **Linux** (Debian, Ubuntu) / **VPS**
 
 ## Установка
 
